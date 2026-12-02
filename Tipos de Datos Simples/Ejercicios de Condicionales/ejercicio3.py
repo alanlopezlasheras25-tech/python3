@@ -10,4 +10,5 @@ if segun == 0 :
     print("Error")
 else:
     division = primer/segun
-    print(f'{division}')
+    print(f'{division}')    
+     
